@@ -1,0 +1,1 @@
+export{t as renderIdeasPdf}from"./ideasPdfFile-BTUhk2-8.js";
