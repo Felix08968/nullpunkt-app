@@ -1,0 +1,1 @@
+export{t as renderIdeaFiles}from"./ideasPdfFile-DNDpyQWs.js";
